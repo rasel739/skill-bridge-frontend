@@ -1,7 +1,7 @@
-import React from 'react';
+import RegisterForm from '@/components/modules/auth/register-form';
 
 const Register = () => {
-  return <div>Register</div>;
+  return <RegisterForm />;
 };
 
 export default Register;

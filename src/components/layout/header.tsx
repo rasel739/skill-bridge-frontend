@@ -16,7 +16,7 @@ import {
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { signOut } from 'better-auth/api';
 import { useSession } from '@/lib/auth-client';
-import Image from 'next/image';
+import Logo from './logo';
 
 const publicLinks = [
   { href: '/', label: 'Home' },
@@ -57,12 +57,7 @@ const Header = () => {
     <header className='sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-backdrop-filter:bg-background/60'>
       <div className='container mx-auto flex h-16 items-center justify-between px-4'>
         {/* Logo */}
-        <Link href='/' className='flex items-center gap-2'>
-          <div className='flex h-9 w-9 items-center justify-center rounded-lg bg-primary text-primary-foreground'>
-            <Image width={96} height={96} src='/skill-bridge-logo.svg' alt='Skill_Bridge_Logo' />
-          </div>
-          <span className='text-xl font-bold gradient-text'>SkillBridge</span>
-        </Link>
+        <Logo />
 
         {/* Desktop Navigation */}
         <nav className='hidden md:flex items-center gap-6'>
