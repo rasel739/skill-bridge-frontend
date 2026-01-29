@@ -1,5 +1,7 @@
+import LoginForm from '@/components/modules/auth/login-form';
+
 const Login = () => {
-  return <div>Login</div>;
+  return <LoginForm />;
 };
 
 export default Login;
